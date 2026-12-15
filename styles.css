@@ -213,6 +213,8 @@ svg { display: block; }
 .dot--off { background: var(--color-outline); }
 
 /* ========== Nav pill ========== */
+/* Concept note: a thin strip above the nav so visitors know this isn't NEXPLAY's own site. It scrolls away; the nav stays. */
+.concept-note { margin: 0; padding: var(--s1) var(--page-padding); background: var(--color-neutral-deep); border-bottom: 1px solid var(--line); color: var(--color-on-surface-secondary); font: var(--weight-medium) var(--text-caption)/var(--leading-caption) var(--font-body); text-align: center; }
 .nav-wrap { position: sticky; top: 0; z-index: 20; padding: var(--s4) var(--page-padding) 0; }
 .nav {
   max-width: 920px;
